@@ -1,0 +1,37 @@
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Backend environment and dependencies
+backend/.env
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Local database backups and exports
+*.sql
+*.sql.gz
+
+# Logs
+*.log
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Archived datasets
+archive/
